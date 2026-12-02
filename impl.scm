@@ -41,15 +41,15 @@
     "'Feuer / Fire'" "'Herz / Heart'" "'Regen / Rain'" "'Traum / Dream'" "irgendeine Stadt" "'Nacht / Night'" "'allein / alone'"
     "Vor- / Nachname" "5 oder mehr Woerter" "Punktuierung / Sonderzeichen (nicht teil eines Scriptes)" "'Ich / I'" "'Du / You'"
     "5 Buchstaben oder weniger" "irgendein Tier" "eine Wortwiederholung" "einen Rechtschreibfehler" "eine Richtung"
-    "eine Farbe" "irgendein Wetterphaenomen" "'Himmel / Sky'" "Begruessung"))
+    "eine Farbe" "'Himmel / Sky'" "Begruessung"))
 
 (define topics
-  '("Lied zur Beerdigung" "Gaming" "Kulturell bereichernde Musik"
+  '("Gaming" "Kulturell bereichernde Musik" "Song, den du früher gehasst hast" "Nostalgie"
     "70s (1970-1979)" "80s (1980-1989)" "90s (1990-1999)" "00s (2000-2009)" "scuffed songtitel"
-    "Meme songs" "toter Kuenstler" "SAUFLIEDER!!!!" "Lieder die man in der Dusche hoeren kann"
+    "Meme songs" "toter Kuenstler" "SAUFLIEDER!!!!"
     "Baustelle" "Jahreszeiten / Monate" "Lieder aus Medien" "Irgendwas mit Essen" "Irgendwas mit Trinken"
     "Lieder auf Deutsch"
-    "Cover / Remix" "Unbekannte Songs von bekannten Kuenstler (1 Song >100m)" "Song mit Rechtschreibfehler" "Weihnachtslieder"
+    "Cover / Remix" "Unbekannte Songs von bekannten Künstler (1 Song >100m)" "Song mit Rechtschreibfehler" "Weihnachtslieder"
     ;; TODO: Create own filter for Genre
     "Rock / Metal" "Elektronische Musik" "Pop" "Rap / Hip Hop"))
 
@@ -291,7 +291,7 @@
                      (string-append "Daily Mix " (number->string mix)
                                     " Song Nr. " (number->string song))))
                   ((= version 6) (string-append "Release Radar Nr. " (number->string value) "."))
-                  ((= version 7) (string-append "Top Songs 2025 Nr. " (number->string value) "."))
+                  ((= version 7) (string-append "Top Songs 2026 Nr. " (number->string value) "."))
                   (else "Unknown category")))))))
 
 (define (create-new-output content)
